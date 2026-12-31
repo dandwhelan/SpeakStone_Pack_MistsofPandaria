@@ -188,6 +188,7 @@ SpeakStoneSoundLengths_Pack_MistsofPandaria = {
     ["29677_completion.ogg"] = 20.04,
     ["29677_description.ogg"] = 38.59,
     ["29677_progress.ogg"] = 11.19,
+    ["29678_completion.ogg"] = 6.25,
     ["29678_description.ogg"] = 13.33,
     ["29679_completion.ogg"] = 5.50,
     ["29679_description.ogg"] = 3.01,
