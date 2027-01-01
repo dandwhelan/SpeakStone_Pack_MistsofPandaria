@@ -100,7 +100,6 @@ local C = {
 ["29753_description"]="1217,2236",
 ["29754_description"]="1365",
 ["29755_completion"]="1029",
-["29755_description"]="1396",
 ["29756_description"]="1021",
 ["29757_description"]="1175,2666",
 ["29759_description"]="886",
@@ -855,7 +854,6 @@ local C = {
 ["31183_description"]="1134",
 ["31184_description"]="1144,2286",
 ["31185_description"]="1203,2576",
-["31186_description"]="925",
 ["31187_description"]="1254",
 ["31188_description"]="1324",
 ["31188_description_npc64259"]="1139",
@@ -1051,7 +1049,6 @@ local C = {
 ["31675_description"]="904",
 ["31676_description"]="978",
 ["31677_completion"]="1401",
-["31677_description"]="1197",
 ["31679_description"]="936,2212",
 ["31680_description"]="1229",
 ["31681_description"]="1291",
@@ -1562,7 +1559,7 @@ local C = {
 ["57076_description"]="1492",
 ["72651_description"]="1018",
 ["76257_completion"]="1337",
-["76257_description"]="1409",
+["76257_description"]="872",
 }
 if SpeakStone_RegisterClipChunks then
     SpeakStone_RegisterClipChunks(addonName, C, 100)
